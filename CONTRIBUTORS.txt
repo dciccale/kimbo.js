@@ -1,2 +1,2 @@
-Denis Ciccale <dciccale@gmail.com>
+Denis Ciccale <539546+dciccale@users.noreply.github.com>
 Bitdeli Chef <chef@bitdeli.com>
